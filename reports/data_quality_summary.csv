@@ -1,0 +1,9 @@
+dataset,issue,count,treatment
+train,missing market_index,374,Retained as missing and handled by the model
+train,missing weight,300,Retained as missing and handled by the model
+train,negative weight,292,Flagged with weight_invalid and converted to missing
+validation,missing market_index,249,Retained as missing and handled by the model
+validation,missing weight,165,Retained as missing and handled by the model
+validation,negative weight,145,Flagged with weight_invalid and converted to missing
+validation,unseen pickup locations,8,Handled by categorical model pipeline
+validation,unseen delivery locations,8,Handled by categorical model pipeline
